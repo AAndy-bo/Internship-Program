@@ -1,4 +1,4 @@
-package com.yuegang.zhihui;
+package com.yuegang.zhihui.common.mq;
 
 import com.yuegang.zhihui.common.core.DomainEvent;
 
@@ -8,8 +8,8 @@ import java.util.Objects;
  * 针对自定义的领域事件完成中间件的传值操作
  * 防御性边界校验
  */
-public final class MqEventPolicy {
-    private MqEventPolicy() {
+public final class MqEnvelopePolicy {
+    private MqEnvelopePolicy() {
     } // 默认构造
 
     /* 校验事件是否具备进入消息队列传输的安全资格 */
